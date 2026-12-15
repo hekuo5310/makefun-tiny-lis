@@ -1,7 +1,7 @@
 from bisect import*
 import os
 f=os.listdir('/input')[0]
-a=iter(map(int,open('/input/'+f).read().split()))
+a=map(int,open('/input/'+f).read().split())
 w=open('/output/'+f[:-2]+'out','w').write
 for _ in range(next(a)):
  p=[]
